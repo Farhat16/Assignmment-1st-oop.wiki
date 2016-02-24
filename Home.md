@@ -1,5 +1,23 @@
 ## Types of Modifier
-  
+
+  Types of Modifier
+ there are two types of modifier 
+   1 ACCESS Modifier
+   2 Non Access Modifier------
+
+ 
+###  ACCESS MODIFIER IN JAVA 
+ the
+    there are 4 types of JAVA ACCESS MODIFIER
+ 1 = private
+ 2=  public
+ 3= protected 
+ 4=default
+### PRIVATE ACCESS MODIFIER
+ 
+The private modifier only accessible with class
+ a visible to the class only
+
 
 
 
