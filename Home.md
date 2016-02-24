@@ -46,7 +46,10 @@ Every class has constructor .IF we do not explicitly write a constructor for a c
 ### local variable 
    variable define inside methods ,constructor or blocks are called local variables. The  variable will b declared and initialize wit  
 
- ### class variable
-  variables are declare with in class , outside any methods with the static keyword .
+ 
+### class variable
+ 
+
+ variables are declare with in class , outside any methods with the static keyword .
  A class can have any number of methods.
 hin the method and the variable will be destroyed when the method has completedte member value .
