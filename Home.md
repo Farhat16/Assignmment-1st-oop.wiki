@@ -10,9 +10,13 @@
  the
     there are 4 types of JAVA ACCESS MODIFIER
  1 = private
- 2=  public
+ 
+2=  public
+
  3= protected 
+
  4=default
+
 ### PRIVATE ACCESS MODIFIER
  
 The private modifier only accessible with class
