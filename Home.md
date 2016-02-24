@@ -2,8 +2,12 @@
 
   Types of Modifier
  there are two types of modifier 
-   1 ACCESS Modifier
-   2 Non Access Modifier------
+  
+
+ 1 ACCESS Modifier
+   
+
+2 Non Access Modifier------
 
  
 ###  ACCESS MODIFIER IN JAVA 
