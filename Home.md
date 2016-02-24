@@ -1,5 +1,14 @@
 ## Types of Modifier
   
+
+
+
+### Public access Modifier  
+visible to the world .
+### protected
+visible in  package and all sub classes .
+
+
 ........................
 
 ## CONSTRUCTOR
