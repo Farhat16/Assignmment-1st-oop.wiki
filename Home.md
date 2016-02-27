@@ -42,8 +42,11 @@ visible in  package and all sub classes .
 Every class has constructor .IF we do not explicitly write a constructor for a class the java compiler builds a default constructor for the class.
 
 ## Getter and setter in java;
- they are also widely known as setter methods often a setter accompanied by getter is also known as accessor which return the value of the private 
+ they are also widely known as setter methods often a setter accompanied by getter is also known as acessor which return the value of the private 
+
+
 ### local variable 
+
    variable define inside methods ,constructor or blocks are called local variables. The  variable will b declared and initialize wit  
 
  
@@ -52,12 +55,14 @@ Every class has constructor .IF we do not explicitly write a constructor for a c
 
 
  variables are declare with in class , outside any methods with the static keyword .
- A class can have any number of methods.
-hin the method and the variable will be destroyed when the method has completedte member value .
+ 
+ 
 
 
+what is class
+????
 
-A class is a group of objects that has common properties. It is a template or blueprint .
+A class is a group of objects that has common properties. It is a template or blueprint.
 
 
 
