@@ -50,6 +50,13 @@ Every class has constructor .IF we do not explicitly write a constructor for a c
 ### class variable
  
 
+
  variables are declare with in class , outside any methods with the static keyword .
  A class can have any number of methods.
 hin the method and the variable will be destroyed when the method has completedte member value .
+
+
+
+A class is a group of objects that has common properties. It is a template or blueprint from which
+
+
