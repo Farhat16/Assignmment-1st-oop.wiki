@@ -57,6 +57,9 @@ hin the method and the variable will be destroyed when the method has completedt
 
 
 
-A class is a group of objects that has common properties. It is a template or blueprint from which
+A class is a group of objects that has common properties. It is a template or blueprint .
+or
+
+ Collection of objects is called class. It is a logical entity.
 
 
