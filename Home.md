@@ -25,13 +25,19 @@
 .
 
 Methods, Variables and Constructors that are declared private can only be accessed within the declared class itself.
-Private access modifier is the most restrictive access level. Class and interfaces cannot be private.
-Variables that are declared private can be accessed outside the class if public getter methods are present in the class.
-Using the private modifier is the main way that an object encapsulates itself and hide data from the outside world.
+Private access  modifier is the most restrictive  access level. Class and interfaces cannot be private.
+Variables that  are declared private can  be  accessed outside the class if public getter  methods are  present in the  class.
+Using the private  modifier is the  main way that  an object encapsulates  itself and hide data  from  the  outside world.
 
 
 ### Public access Modifier  
-visible to the world .
+"visible to the world".
+
+A class, method,  constructor, interface etc  declared  public can be accessed  from  any other class. Therefore  fields, methods, blocks  declared inside a public class can be  accessed from any  class  belonging to the  Java  Universe.
+However if  the public  class we are trying  to access  is in a       different  package, then the public  class  still need to be imported.
+Because of class inheritance, all public  methods  and variables of a class are inherited  by  its subclasses.
+
+
 ### protected
 
 visible in  package and all sub classes .
@@ -44,6 +50,7 @@ visible in  package and all sub classes .
 Every class has constructor .IF we do not explicitly write a constructor for a class the java compiler builds a default constructor for the class.
 
 ## Getter and setter in java;
+
  they are also widely known as setter methods often a setter accompanied by getter is also known as acessor which return the value of the private 
 
 
